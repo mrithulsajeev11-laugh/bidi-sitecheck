@@ -19,14 +19,15 @@
 - Initial Chromium verification passed on Ubuntu in GitHub Actions; the
   automated tests do not establish coverage of arbitrary sites or devices.
 
-## Before a public release
+## Public alpha and next release
 
-- Confirm project/package name availability and maintainership.
+- Maintain the GitHub project; check package-name availability separately before
+  any future package-registry publication.
 - Let a few developers try the tool against their own local exports; collect
   reproducible feedback without collecting their source files or user data.
 - Review false positives in restaurant, salon and mixed-language sites.
 - Completed: execute the included CI workflow and verify both browser integration tests.
-- Document issue-reporting and security-contact practices.
+- Completed: document issue-reporting and security-contact practices.
 
 ## Candidate improvements (not implemented)
 

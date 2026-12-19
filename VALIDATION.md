@@ -31,4 +31,4 @@ after a real Chromium installation is available.
 | Chromium, Python 3.12 / Ubuntu | 27 tests passed, zero skipped; both browser integration tests passed |
 | Chromium CLI switch scenario at 390px | 1 HTML page; zero errors, warnings, or hints |
 
-The local environment's missing Chromium originally prevented the two browser tests from running. GitHub's installed Chromium resolved that blocker. These results validate the synthetic fixtures and tested behavior only, not real-device compatibility, every website, complete accessibility or security, or developer adoption. No public release has been made.
+The local environment's missing Chromium originally prevented the two browser tests from running. GitHub's installed Chromium resolved that blocker. These results validate the synthetic fixtures and tested behavior only, not real-device compatibility, every website, complete accessibility or security, or developer adoption. The public alpha is available; no external usage or independent review is claimed.

@@ -21,7 +21,14 @@ site generators, or plain HTML.
 
 ## Quick start
 
-Python 3.10 or newer is required. From the project directory:
+Python 3.10 or newer is required. Clone the project (or download the source archive from Releases):
+
+```sh
+git clone https://github.com/mrithulsajeev11-laugh/bidi-sitecheck.git
+cd bidi-sitecheck
+```
+
+From the project directory:
 
 ```sh
 python3 -m bidi_sitecheck examples/site --locale-pair en ar --locale-navigation
@@ -166,8 +173,8 @@ pre-launch routine convenient across direction, routes, local links and language
 switch regression. It does not claim unique features or replace these tools.
 
 Pull requests for reproducible bugs, additional language fixtures, more robust
-parsing, and report accessibility are welcome once the repository is public.
-See CONTRIBUTING.md.
+parsing, and report accessibility are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+For security concerns, see [SECURITY.md](SECURITY.md).
 
 ## References
 
