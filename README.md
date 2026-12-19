@@ -41,6 +41,25 @@ After installing the project locally using `pip install .`, the equivalent
 command is `bidi-sitecheck`. The runtime only uses Python's standard library;
 packaging needs setuptools. Static mode does not request remote URLs.
 
+## Try it in three minutes
+
+Run the clean fixture above, then compare it with an intentionally broken one:
+
+```sh
+python3 -m bidi_sitecheck examples/broken --locale-pair en ar --locale-navigation --fail-on none
+```
+
+Verified output from the included fixtures:
+
+| Fixture | HTML pages | Errors | Warnings | Hints |
+|---|---:|---:|---:|---:|
+| `examples/site` | 2 | 0 | 0 | 0 |
+| `examples/broken` | 3 | 1 | 8 | 2 |
+
+Example findings from the broken fixture: `RTL_ROOT`, `DUPLICATE_ID`, `LOCAL_LINK`, and `MISSING_FRAGMENT`. These are synthetic test sites, not customer data or evidence of real-world adoption.
+
+**Have a bilingual or RTL project?** [Share early-adopter feedback](https://github.com/mrithulsajeev11-laugh/bidi-sitecheck/issues/1). A minimal synthetic example is enough; please don't share confidential project files or personal data.
+
 ## Optional browser regression checks (experimental)
 
 For your own trusted local HTML and JavaScript only:
