@@ -8,8 +8,9 @@
 - Added experimental Chromium checks with a local-only HTTP test server,
   explicit language-switch assertions, and coverage reporting.
 - Added synthetic switch scenario, regression tests, CI workflow and limitations.
-- Browser execution is blocked in the initial development environment by the
-  missing Chromium executable. Do not treat this version as browser-validated.
+- The initial local environment lacked Chromium; subsequent GitHub Actions
+  testing passed all 27 tests, including both Chromium integration tests.
+  Browser coverage remains experimental and limited to the tested fixtures.
 
 ## 0.1.0 — 2026-12-19 (alpha)
 

@@ -18,3 +18,17 @@ wrapper present but its real executable absent.
 These are local development results, not evidence of adoption or external
 review. The included browser fixture and tests are intended for execution
 after a real Chromium installation is available.
+
+## GitHub Actions verification — 2026-12-19
+
+[Quality checks run #1](https://github.com/mrithulsajeev11-laugh/bidi-sitecheck/actions/runs/50501353064) on commit `6f9f527864fcd6d4d59dd1bbafd0cf07c12532cd` completed successfully.
+
+| Job | Verified result |
+|---|---|
+| Static, Python 3.10 | Passed |
+| Static, Python 3.12 | Passed |
+| Static, Python 3.14 | Passed |
+| Chromium, Python 3.12 / Ubuntu | 27 tests passed, zero skipped; both browser integration tests passed |
+| Chromium CLI switch scenario at 390px | 1 HTML page; zero errors, warnings, or hints |
+
+The local environment's missing Chromium originally prevented the two browser tests from running. GitHub's installed Chromium resolved that blocker. These results validate the synthetic fixtures and tested behavior only, not real-device compatibility, every website, complete accessibility or security, or developer adoption. No public release has been made.

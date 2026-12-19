@@ -16,8 +16,8 @@
 - Experimental Chromium rendering and language-switch scenario runner with
   explicit coverage.
 - Local server isolation tests and manually triggered quality workflow.
-- Browser verification remains a release gate; this is not a verified
-  browser-backed release.
+- Initial Chromium verification passed on Ubuntu in GitHub Actions; the
+  automated tests do not establish coverage of arbitrary sites or devices.
 
 ## Before a public release
 
@@ -25,7 +25,7 @@
 - Let a few developers try the tool against their own local exports; collect
   reproducible feedback without collecting their source files or user data.
 - Review false positives in restaurant, salon and mixed-language sites.
-- Execute the included CI workflow and verify both browser integration tests.
+- Completed: execute the included CI workflow and verify both browser integration tests.
 - Document issue-reporting and security-contact practices.
 
 ## Candidate improvements (not implemented)

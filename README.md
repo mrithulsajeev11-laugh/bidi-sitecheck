@@ -4,10 +4,10 @@ Local regression checks for multilingual websites — especially Arabic/English
 and other right-to-left/localized websites. Dependency-free static checks,
 with an optional experimental Chromium runner for trusted local exports.
 
-**Status:** 0.2.0 alpha. Static checks are tested; the browser runner includes
-integration tests but requires a working Chromium installation. In the initial
-development environment the Chromium binary was unavailable, so browser
-integration remains unverified. This project inspects built HTML on your
+**Status:** 0.2.0 alpha. Automated static checks passed on Python 3.10, 3.12,
+and 3.14; the experimental Chromium runner passed all 27 tests, including
+both browser integration tests, on Ubuntu with Python 3.12. See [validation evidence](VALIDATION.md).
+This project inspects built HTML on your
 computer, does not collect analytics, and does not change your site. It is an
 additional quality gate, not a standards conformance replacement.
 
@@ -153,8 +153,8 @@ python3 -m unittest discover -s tests -v
 BIDI_TEST_CHROMIUM=auto python3 -m unittest discover -s tests -v
 ```
 
-A manually triggered GitHub Actions quality workflow is included. It has not
-been run in GitHub; review it before enabling it in a repository.
+A manually triggered GitHub Actions quality workflow is included. Its first
+run passed all four jobs; review the workflow before enabling it in another repository.
 
 ## How it fits with existing tools
 
