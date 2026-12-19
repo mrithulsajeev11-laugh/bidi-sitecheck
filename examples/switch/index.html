@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synthetic bilingual switch fixture</title>
+<style>
+body {font: 16px system-ui; margin:0;padding:16px}
+.menu {display:flex;gap:12px;flex-wrap:wrap}
+button {padding:12px 18px;font:inherit;}
+</style></head>
+<body>
+<nav class="menu"><button id="en" lang="en">English</button><button id="ar" lang="ar">العربية</button></nav>
+<main><h1 id="heading">Example studio</h1><p id="description">Choose a language.</p></main>
+<script>
+const data = {en:["ltr","Example studio","Choose a language."], ar:["rtl","استوديو تجريبي","اختر اللغة."]};
+for (const language of Object.keys(data)) {
+  document.getElementById(language).addEventListener("click", () => {
+    const [direction, title, description] = data[language];
+    document.documentElement.lang = language;
+    document.documentElement.dir = direction;
+    document.getElementById("heading").textContent = title;
+    document.getElementById("description").textContent = description;
+  });
+}
+</script>
+</body></html>

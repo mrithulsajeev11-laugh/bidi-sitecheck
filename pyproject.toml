@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bidi-sitecheck"
+version = "0.2.0"
+description = "Local multilingual website regression checks with optional browser scenarios"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = []
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Internationalization",
+  "Topic :: Software Development :: Quality Assurance",
+]
+
+[project.optional-dependencies]
+browser = ["playwright>=1.48"]
+
+[project.scripts]
+bidi-sitecheck = "bidi_sitecheck.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["bidi_sitecheck*"]

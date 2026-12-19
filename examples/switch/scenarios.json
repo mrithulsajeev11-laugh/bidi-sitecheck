@@ -1,0 +1,13 @@
+{
+  "scenarios": [
+    {
+      "name": "English–Arabic round trip",
+      "page": "index.html",
+      "width": 390,
+      "steps": [
+        {"click": "#ar", "lang": "ar", "dir": "rtl", "text": {"selector": "#heading", "contains": "استوديو تجريبي"}},
+        {"click": "#en", "lang": "en", "dir": "ltr", "text": {"selector": "#heading", "contains": "Example studio"}}
+      ]
+    }
+  ]
+}
